@@ -1,70 +1,77 @@
 <div align="center">
   <picture>
     <source media="(max-width: 720px)" srcset="./assets/profile-hero-mobile.svg">
-    <img src="./assets/profile-hero-desktop.svg" alt="XiGeMaX：把日常记录，做成稳定、可维护的工具" width="100%">
+    <img src="./assets/profile-hero-desktop.svg" alt="XiGeMaX：把日常记录，做得更顺手。" width="100%">
   </picture>
 </div>
 
 <p align="center">
-  <strong>独立开发 · 自托管工具 · 移动端优先</strong><br>
-  从日历协作、家庭照护到轮班排程，把高频而琐碎的日常需求做成可靠、可长期维护的产品。
-</p>
-
-<p align="center">
   <a href="https://xigemax.pages.dev/"><strong>项目与维护记录</strong></a>
-  &nbsp;·&nbsp;
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://xigemax.pages.dev/projects/ycalendar/">Y日历</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://github.com/XiGeMaX/Baby_tracker">Baby Tracker</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/XiGeMaX/MAS-zh_CN">MAS-zh_CN</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://xigemax.pages.dev/projects/sloop/">Sloop</a>
 </p>
 
-## 正在打磨
+## 三个长期项目
+
+把每天重复发生的小事，做成可以长期信赖的工具。
 
 <table>
   <tr>
     <td width="92" valign="top">
-      <img src="./assets/ycalendar-icon-rounded.svg" width="72" alt="Y日历图标">
+      <img src="./assets/ycalendar-icon-rounded.svg" width="68" alt="Y日历图标">
     </td>
     <td valign="top">
       <h3><a href="https://xigemax.pages.dev/projects/ycalendar/">Y日历</a></h3>
-      <p>自托管多用户日历，覆盖农历、重复日程、CalDAV、MCP 与离线回放。同一套领域逻辑可运行在单容器 SQLite 或 Cloudflare D1/KV。</p>
+      <p>把多人共享的日程做成一套可自托管、可离线、也能交给 AI 助手读取的系统。覆盖农历、重复日程、CalDAV、MCP 与离线回放。</p>
       <p><code>Go</code> <code>Vue 3</code> <code>TypeScript</code> <code>SQLite</code> <code>PWA</code></p>
     </td>
   </tr>
   <tr>
     <td width="92" valign="top">
-      <img src="./assets/baby-tracker-icon-rounded.svg" width="72" alt="Baby Tracker 图标">
+      <img src="./assets/baby-tracker-icon-rounded.svg" width="68" alt="Baby Tracker 图标">
     </td>
     <td valign="top">
       <h3><a href="https://github.com/XiGeMaX/Baby_tracker">Baby Tracker</a></h3>
-      <p>面向家庭自托管的照护记录系统，覆盖喂养、排泄、成长与健康随访，并提供 Home Assistant、MCP、备份恢复和移动端 PWA。</p>
+      <p>把照护记录从纸笔和聊天记录里带出来，让家人共享同一份清晰、可备份的成长档案。覆盖喂养、排泄、成长、健康随访与恢复流程。</p>
       <p><code>Go</code> <code>SQLite</code> <code>Home Assistant</code> <code>MCP</code> <code>Docker</code></p>
     </td>
   </tr>
   <tr>
     <td width="92" valign="top">
-      <img src="./assets/sloop-icon-rounded.svg" width="72" alt="Sloop 图标">
+      <img src="./assets/sloop-icon-rounded.svg" width="68" alt="Sloop 图标">
     </td>
     <td valign="top">
       <h3><a href="https://xigemax.pages.dev/projects/sloop/">Sloop</a></h3>
-      <p>把多日轮班周期变成可分享、可订阅的日历。支持跨夜班、休息窗口、ICS 与 webcal 订阅，以及可限定权限的 MCP 接入。</p>
+      <p>把复杂轮班周期变成可分享、可订阅的日历，让排班、跨夜班和休息窗口一眼可读，并支持 ICS 订阅与权限受控的 MCP 接入。</p>
       <p><code>Go</code> <code>SQLite</code> <code>ICS</code> <code>MCP</code> <code>Docker</code></p>
     </td>
   </tr>
 </table>
 
-## 我如何做产品
+## 做产品的三个约束
 
-- **真实问题优先**：先处理高频、具体的日常需求，再决定是否扩展。
-- **数据由你掌握**：默认支持自托管，让数据留在自己的设备或服务器。
-- **维护成本可控**：把测试、升级、备份和恢复纳入产品，而不是留到最后。
+- **从真实的一天开始。** 先处理高频、具体的日常需求，再决定是否扩展。
+- **数据留在自己手里。** 默认支持自托管，让记录掌握在自己的设备或服务器上。
+- **把维护算进产品。** 测试、升级、备份和恢复不是收尾工作，而是产品本身的一部分。
 
 ## 常用工具
 
-`Go` `TypeScript` `Vue 3` `SQLite` `Tailwind CSS` `PWA` `Docker` `MCP`
+<p>
+  <code>Go</code> <code>TypeScript</code> <code>Vue 3</code> <code>SQLite</code>
+  <code>Tailwind CSS</code> <code>PWA</code> <code>Docker</code> <code>MCP</code>
+</p>
+
+---
 
 <p align="center">
-  <a href="https://xigemax.pages.dev/"><strong>查看项目与维护记录</strong></a>
+  想看看这些工具怎么被维护？<br>
+  <a href="https://xigemax.pages.dev/"><strong>访问项目站点</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://github.com/XiGeMaX/MAS-zh_CN">MAS-zh_CN</a>
 </p>
 
 <p align="center">
