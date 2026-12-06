@@ -12,11 +12,11 @@ web
 
 ## Product Purpose
 
-[Inferred from the repository and request] Introduce XiGeMaX as an independent maker of practical, self-hosted daily tools, and give visitors a clear path into the three main projects and the project site.
+[Inferred from the repository and request] Introduce XiGeMaX as an independent maker of practical, self-hosted development and daily-life tools, and give visitors a clear path into the four main projects and the project site.
 
 ## Positioning
 
-XiGeMaX builds local-first, mobile-first tools for recurring everyday needs: shared calendars, family care records, and shift schedules. The products are designed to be maintained for the long term, with data ownership and backup paths treated as product features.
+XiGeMaX builds local-first tools for development and recurring everyday needs: quick tunnels, shared calendars, family care records, and shift schedules. The products are designed to be maintained for the long term, with data ownership and backup paths treated as product features.
 
 ## Operating Context
 
@@ -24,8 +24,8 @@ The primary surface is the GitHub profile README. It is viewed at desktop and mo
 
 ## Capabilities and Constraints
 
-- The page links to the project site, Y Calendar, Baby Tracker, Sloop, and MAS-zh_CN.
-- The repository currently contains a responsive profile hero plus three project icons.
+- The page links to the project site, Apace, Y Calendar, Baby Tracker, Sloop, and MAS-zh_CN.
+- The repository currently contains a responsive profile hero, the real XiGeMaX avatar, and four project icons.
 - The profile must remain useful when images are unavailable, so the core introduction and project links stay in semantic Markdown.
 - No visitor analytics, customer counts, testimonials, benchmarks, or deployment claims are present.
 
@@ -38,13 +38,14 @@ The primary surface is the GitHub profile README. It is viewed at desktop and mo
 ## Evidence on Hand
 
 - `README.md`: current profile introduction, project summaries, principles, and stack.
-- `assets/profile-hero-desktop.svg` and `assets/profile-hero-mobile.svg`: responsive hero artwork.
-- `assets/ycalendar-icon-rounded.svg`, `assets/baby-tracker-icon-rounded.svg`, and `assets/sloop-icon-rounded.svg`: project identity assets.
-- Public links: https://xigemax.pages.dev/, https://github.com/XiGeMaX/Baby_tracker, and https://github.com/XiGeMaX/MAS-zh_CN.
+- `assets/profile-hero-desktop.svg` and `assets/profile-hero-mobile.svg`: responsive hero artwork with embedded real identity assets.
+- `assets/avatar.png`: the real XiGeMaX GitHub avatar.
+- `assets/apace-icon.png`, `assets/ycalendar-icon.png`, `assets/baby-tracker-icon.png`, and `assets/sloop-icon.png`: project identity assets.
+- Public links: https://xigemax.pages.dev/, https://github.com/XiGeMaX/Apace, https://github.com/XiGeMaX/Baby_tracker, and https://github.com/XiGeMaX/MAS-zh_CN.
 
 ## Product Principles
 
-1. Start from a real, recurring need rather than an abstract feature list.
+1. Start from a real development or recurring daily need rather than an abstract feature list.
 2. Keep data and recovery paths under the user's control.
 3. Treat maintenance, testing, and upgrades as part of the product.
 4. Make the common path obvious and keep advanced capability one level deeper.

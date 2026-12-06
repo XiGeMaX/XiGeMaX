@@ -1,12 +1,14 @@
 <div align="center">
   <picture>
     <source media="(max-width: 720px)" srcset="./assets/profile-hero-mobile.svg">
-    <img src="./assets/profile-hero-desktop.svg" alt="XiGeMaX：把日常记录，做得更顺手。" width="100%">
+    <img src="./assets/profile-hero-desktop.svg" alt="XiGeMaX：把常用工具，做得更顺手。" width="100%">
   </picture>
 </div>
 
 <p align="center">
   <a href="https://xigemax.pages.dev/"><strong>项目与维护记录</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://github.com/XiGeMaX/Apace">Apace</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://xigemax.pages.dev/projects/ycalendar/">Y日历</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
@@ -15,14 +17,24 @@
   <a href="https://xigemax.pages.dev/projects/sloop/">Sloop</a>
 </p>
 
-## 三个长期项目
+## 四个长期项目
 
 把每天重复发生的小事，做成可以长期信赖的工具。
 
 <table>
   <tr>
     <td width="92" valign="top">
-      <img src="./assets/ycalendar-icon-rounded.svg" width="68" alt="Y日历图标">
+      <img src="./assets/apace-icon.png" width="68" alt="Apace 图标">
+    </td>
+    <td valign="top">
+      <h3><a href="https://github.com/XiGeMaX/Apace">Apace</a></h3>
+      <p>把本机服务变成多条可观测的临时公网链接，统一管理 Cloudflare Quick Tunnel、localtunnel、Serveo 与 localhost.run，并提供健康检查、日志、REST API 与 MCP。</p>
+      <p><code>Go</code> <code>Vue 3</code> <code>Wails</code> <code>SQLite</code> <code>Docker</code> <code>MCP</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="92" valign="top">
+      <img src="./assets/ycalendar-icon.png" width="68" alt="Y日历图标">
     </td>
     <td valign="top">
       <h3><a href="https://xigemax.pages.dev/projects/ycalendar/">Y日历</a></h3>
@@ -32,7 +44,7 @@
   </tr>
   <tr>
     <td width="92" valign="top">
-      <img src="./assets/baby-tracker-icon-rounded.svg" width="68" alt="Baby Tracker 图标">
+      <img src="./assets/baby-tracker-icon.png" width="68" alt="Baby Tracker 图标">
     </td>
     <td valign="top">
       <h3><a href="https://github.com/XiGeMaX/Baby_tracker">Baby Tracker</a></h3>
@@ -42,7 +54,7 @@
   </tr>
   <tr>
     <td width="92" valign="top">
-      <img src="./assets/sloop-icon-rounded.svg" width="68" alt="Sloop 图标">
+      <img src="./assets/sloop-icon.png" width="68" alt="Sloop 图标">
     </td>
     <td valign="top">
       <h3><a href="https://xigemax.pages.dev/projects/sloop/">Sloop</a></h3>
